@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MelodyHouse Music School — Practice Website</title>
+<meta name="description" content="Sample practice website for a music school with course search, fee calculator and trial lesson booking.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#">Melody<span>House</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav" id="mainNav">
+    <a href="#courses">Courses</a><a href="#fees">Fee Calculator</a><a href="#why">Why Us</a><a href="#faq">FAQ</a><a href="#trial" class="btn btn-small">Free Trial Lesson</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Sample / Practice Website</p>
+    <h1>Learn music, one joyful lesson at a time.</h1>
+    <p>Explore sample courses for piano, guitar, vocals and more. All courses, fees and details on this page are practice data only.</p>
+    <div class="hero-actions"><a href="#courses" class="btn">Explore Courses</a><a href="#trial" class="btn btn-outline">Book a Trial</a></div>
+  </div>
+  <div class="hero-card" aria-hidden="true"><div class="notes">♪ ♫ ♪</div><p>Sample classes for kids,<br>teens and adults</p></div>
+</section>
+
+<section id="courses" class="section">
+  <h2>Sample Courses</h2>
+  <p class="section-sub">Search by instrument or filter by level. Fees are sample monthly fees in PKR.</p>
+  <div class="controls">
+    <input type="search" id="courseSearch" placeholder="Search courses..." aria-label="Search courses">
+    <div class="filter-row" id="filterRow">
+      <button class="chip active" data-filter="all">All levels</button>
+      <button class="chip" data-filter="beginner">Beginner</button>
+      <button class="chip" data-filter="intermediate">Intermediate</button>
+      <button class="chip" data-filter="advanced">Advanced</button>
+    </div>
+  </div>
+  <div class="grid" id="courseGrid"></div>
+  <p class="empty" id="courseEmpty" hidden>No sample courses match your search.</p>
+</section>
+
+<section id="fees" class="section alt">
+  <h2>Monthly Fee Calculator</h2>
+  <p class="section-sub">Estimate a sample monthly fee based on lessons per week and class type.</p>
+  <form class="calc" id="feeForm">
+    <label>Course
+      <select id="feeCourse"></select>
+    </label>
+    <label>Lessons per week
+      <select id="feeLessons">
+        <option value="1">1 lesson / week</option>
+        <option value="2" selected>2 lessons / week</option>
+        <option value="3">3 lessons / week</option>
+      </select>
+    </label>
+    <label>Class type
+      <select id="feeType">
+        <option value="1">Group class</option>
+        <option value="1.8">One-to-one (×1.8)</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" id="feeSibling"> Sibling discount (−10%)</label>
+    <div class="calc-result">Estimated monthly fee: <strong id="feeTotal">PKR 0</strong></div>
+  </form>
+</section>
+
+<section id="why" class="section">
+  <h2>Why Learn With Us (Sample)</h2>
+  <div class="grid three">
+    <article class="card"><h3>Friendly Teachers</h3><p>Sample certified instructors who make practice fun for every age.</p></article>
+    <article class="card"><h3>Flexible Timings</h3><p>Sample morning, evening and weekend batches for school and work schedules.</p></article>
+    <article class="card"><h3>Stage Performances</h3><p>Sample quarterly recitals where students perform for family and friends.</p></article>
+  </div>
+</section>
+
+<section id="faq" class="section alt">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">Do I need my own instrument?</button><div class="faq-a" hidden><p>Practice answer: sample practice instruments are available in class; owning one helps home practice.</p></div></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">What age can children start?</button><div class="faq-a" hidden><p>Practice answer: sample kids batches start from age 5.</p></div></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">Can I switch courses later?</button><div class="faq-a" hidden><p>Practice answer: yes, sample students can switch instrument at the start of a new month.</p></div></div>
+</section>
+
+<section id="trial" class="section">
+  <h2>Book a Sample Free Trial Lesson</h2>
+  <form class="booking" id="trialForm" novalidate>
+    <label>Student name <input type="text" id="trName" placeholder="e.g. Fatima Noor"></label>
+    <label>Phone <input type="tel" id="trPhone" placeholder="03XX-XXXXXXX"></label>
+    <label>Instrument
+      <select id="trInstrument">
+        <option value="">Select an instrument</option>
+        <option>Piano</option><option>Guitar</option><option>Vocals</option><option>Violin</option><option>Drums</option>
+      </select>
+    </label>
+    <button type="submit" class="btn">Request Trial Lesson</button>
+    <p class="form-msg" id="trialMsg" role="status"></p>
+  </form>
+</section>
+
+<footer><p>MelodyHouse Music School — sample practice website. No real school, courses or fees.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
